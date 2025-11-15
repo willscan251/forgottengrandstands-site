@@ -1,0 +1,11 @@
+:root {
+  /* Moody, vintage palette with rust & gold */
+  --color-bg:        #171814;  /* dark charcoal backdrop */
+  --color-text:      #D9C183;  /* sand-toned main copy */
+  --color-primary:   #8E5033;  /* rust orange for buttons & banners */
+  --color-accent:    #BFA363;  /* aged gold for borders & highlights */
+  --color-neutral:   #4A4946;  /* muted grey for form fields */
+  --color-footer:    #13110F;  /* deep black-brown footer */
+  --footer-hover:    #3A3530;  /* darker taupe on hover */
+  --theme-bg: url("images/fgbg.png");
+}
